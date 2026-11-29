@@ -19,6 +19,19 @@ Made in Karachi for Pakistani shops, by Kamran Computer Care.</p>
 | 📴 **Works offline** | Keep selling when the internet is down; syncs later |
 | 🔒 **Secure** | Each shop's data is private; only approved Google accounts can sign in |
 
+## See it
+
+<p align="center">
+  <img src="images/DukaanPro_02_Udhaar_Portrait_EN.png" alt="Udhaar ledger" width="260">
+  <img src="images/DukaanPro_03_Profit_Portrait_EN.png" alt="Daily profit" width="260">
+  <img src="images/DukaanPro_04_WhatsApp_Bills_Story_EN.png" alt="WhatsApp bills" width="200">
+</p>
+<p align="center">
+  <img src="images/DukaanPro_02_Udhaar_Portrait_UR.png" alt="Udhaar ledger (Urdu)" width="260">
+</p>
+
+▶️ **Watch the full video:** [youtu.be/-wij1-ianUw](https://youtu.be/-wij1-ianUw)
+
 ## Price
 
 | Package | Price |
@@ -32,7 +45,9 @@ One package, all features. **Free demo + 3-day trial.**
 
 - 📱 WhatsApp: **0318-8920020**
 - 🌐 Website: [www.kamran-computer-care.com](https://www.kamran-computer-care.com)
-- ▶️ YouTube: **@KamranComputerCare**
+- 📋 All features: [kamran-computer-care.com/dukaanpro-features](https://www.kamran-computer-care.com/dukaanpro-features)
+- 📘 User guide: [kamran-computer-care.com/dukaanpro-guide](https://www.kamran-computer-care.com/dukaanpro-guide)
+- ▶️ YouTube: [@KamranComputerCare](https://www.youtube.com/@KamranComputerCare)
 - 📍 Kamran Computer Care, North Nazimabad, Karachi
 
 ---
